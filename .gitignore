@@ -1,0 +1,4 @@
+
+# Large artifacts
+artifacts/q_tables/
+*.pkl
